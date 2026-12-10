@@ -301,40 +301,40 @@ export default function App() {
 
   if (route === 'parent-login') {
     return (
-      <div className="min-h-screen w-full bg-[#1e1e1e] flex flex-col items-center justify-center px-4 py-8">
+      <div className="min-h-screen w-full bg-[#1e1e1e] flex flex-col items-center justify-center px-3.5 sm:px-4 py-8">
         <div className="flex flex-col items-center text-center">
-          <div className="w-[58px] h-[58px] rounded-[12px] bg-[#c9a227] flex items-center justify-center overflow-hidden shadow-[0_0_24px_rgba(201,162,39,0.28)]">
+          <div className="w-[66px] h-[66px] md:w-[58px] md:h-[58px] rounded-[12px] bg-[#c9a227] flex items-center justify-center overflow-hidden shadow-[0_0_24px_rgba(201,162,39,0.28)]">
             <img
               src="/assets/key-icon.png"
               alt="Access Code Key Icon"
-              className="w-[46px] h-[46px] object-contain select-none"
+              className="w-[52px] h-[52px] md:w-[46px] md:h-[46px] object-contain select-none"
             />
           </div>
 
           <h1
-            className="mt-[16px] text-[22px] font-bold leading-[1.2] text-white tracking-[-0.01em]"
+            className="mt-[16px] text-[24px] md:text-[22px] font-bold leading-[1.2] text-white tracking-[-0.01em]"
             style={{ fontFamily: 'Georgia, "Times New Roman", serif' }}
           >
             Enter Your Access Code
           </h1>
-          <p className="mt-[6px] text-[12px] leading-[1.3] text-[#9ca3af]">
+          <p className="mt-[6px] text-[13px] md:text-[12px] leading-[1.3] text-[#9ca3af]">
             Cape Coast Technical Institute
           </p>
         </div>
 
         <main
-          className="mt-[22px] w-full max-w-[309px] bg-white rounded-[12px] px-[18px] pt-[20px] pb-[19px] shadow-[0_12px_36px_rgba(0,0,0,0.45)] flex flex-col"
+          className="mt-[22px] w-full max-w-[440px] md:max-w-[309px] bg-white rounded-[14px] md:rounded-[12px] px-[22px] pt-[24px] pb-[24px] md:px-[18px] md:pt-[20px] md:pb-[19px] shadow-[0_12px_36px_rgba(0,0,0,0.45)] flex flex-col"
           aria-label="Enter Your Access Code"
         >
           <button
             type="button"
             onClick={() => navigate('parent-access')}
-            className="self-start text-[11px] text-[#64748b] hover:text-[#334155] cursor-pointer"
+            className="self-start text-[12.5px] md:text-[11px] text-[#64748b] hover:text-[#334155] cursor-pointer"
           >
             ← Back
           </button>
 
-          <p className="mt-[18px] text-[11px] leading-[1.48] text-[#64748b]">
+          <p className="mt-[18px] text-[13px] md:text-[11px] leading-[1.48] text-[#64748b]">
             Enter the Admission ID and the access code you received by SMS or email
             to view your child&apos;s results.
           </p>
@@ -342,16 +342,16 @@ export default function App() {
           <form onSubmit={handleViewResults} className="mt-[18px] flex flex-col" noValidate>
             <label
               htmlFor="parent-login-admission-id"
-              className="block text-[9.5px] font-bold uppercase tracking-[0.03em] text-[#475569] mb-[8px]"
+              className="block text-[11px] md:text-[9.5px] font-bold uppercase tracking-[0.03em] text-[#475569] mb-[8px]"
             >
               STUDENT&apos;S ADMISSION ID *
             </label>
             <div className="relative">
               <IdCard
-                size={13}
+                size={15}
                 strokeWidth={1.75}
                 aria-hidden="true"
-                className="pointer-events-none absolute left-[10px] top-1/2 -translate-y-1/2 text-[#94a3b8]"
+                className="pointer-events-none absolute left-[11px] md:left-[10px] top-1/2 -translate-y-1/2 text-[#94a3b8]"
               />
               <input
                 id="parent-login-admission-id"
@@ -363,30 +363,30 @@ export default function App() {
                   if (parentLoginNotice) setParentLoginNotice(null);
                 }}
                 placeholder="e.g. CCTI/ADM24/663"
-                className="w-full h-[31px] rounded-[6px] border border-[#e2e8f0] bg-white pl-[28px] pr-[10px] text-[11px] text-[#1e293b] placeholder:text-[#7c828a] focus:outline-none focus:border-[#365ae0] transition-colors"
+                className="w-full h-[40px] md:h-[31px] rounded-[6px] border border-[#e2e8f0] bg-white pl-[34px] md:pl-[28px] pr-[12px] md:pr-[10px] text-[13px] md:text-[11px] text-[#1e293b] placeholder:text-[#7c828a] focus:outline-none focus:border-[#365ae0] transition-colors"
               />
             </div>
 
             <button
               type="button"
               onClick={() => navigate('retrieve-id')}
-              className="mt-[6px] self-start text-[10.5px] font-semibold text-[#365ae0] underline underline-offset-2 hover:opacity-80 cursor-pointer"
+              className="mt-[8px] md:mt-[6px] self-start text-[12.5px] md:text-[10.5px] font-semibold text-[#365ae0] underline underline-offset-2 hover:opacity-80 cursor-pointer"
             >
               Forgot your child&apos;s ID?
             </button>
 
             <label
               htmlFor="access-code-input"
-              className="block text-[9.5px] font-bold uppercase tracking-[0.03em] text-[#475569] mt-[15px] mb-[8px]"
+              className="block text-[11px] md:text-[9.5px] font-bold uppercase tracking-[0.03em] text-[#475569] mt-[18px] md:mt-[15px] mb-[8px]"
             >
               ACCESS CODE *
             </label>
             <div className="relative">
               <Key
-                size={12}
+                size={14}
                 strokeWidth={1.75}
                 aria-hidden="true"
-                className="pointer-events-none absolute left-[10px] top-1/2 -translate-y-1/2 text-[#94a3b8]"
+                className="pointer-events-none absolute left-[11px] md:left-[10px] top-1/2 -translate-y-1/2 text-[#94a3b8]"
               />
               <input
                 id="access-code-input"
@@ -398,14 +398,14 @@ export default function App() {
                   if (parentLoginNotice) setParentLoginNotice(null);
                 }}
                 placeholder="CCTI-XXXXXXXX"
-                className="w-full h-[31px] rounded-[6px] border border-[#e2e8f0] bg-white pl-[28px] pr-[10px] text-[11px] text-[#1e293b] placeholder:text-[#7c828a] focus:outline-none focus:border-[#365ae0] transition-colors"
+                className="w-full h-[40px] md:h-[31px] rounded-[6px] border border-[#e2e8f0] bg-white pl-[34px] md:pl-[28px] pr-[12px] md:pr-[10px] text-[13px] md:text-[11px] text-[#1e293b] placeholder:text-[#7c828a] focus:outline-none focus:border-[#365ae0] transition-colors"
               />
             </div>
 
             {parentLoginNotice && (
               <div
                 role="alert"
-                className={`mt-[14px] rounded-[6px] border px-[12px] py-[7px] text-[10.5px] leading-[1.35] ${
+                className={`mt-[14px] rounded-[6px] border px-[12px] py-[8px] md:py-[7px] text-[12px] md:text-[10.5px] leading-[1.35] ${
                   parentLoginNotice.type === 'error'
                     ? 'border-[#f1aeb5] bg-[#f8d7da] text-[#58151c]'
                     : 'border-[#bfdbfe] bg-[#eff6ff] text-[#1e40af]'
@@ -417,7 +417,7 @@ export default function App() {
 
             <button
               type="submit"
-              className={`${parentLoginNotice ? 'mt-[14px]' : 'mt-[19px]'} w-full h-[29px] rounded-[6px] bg-[#365ae0] hover:bg-[#2d4ec7] active:bg-[#2542ad] text-white text-[11px] font-semibold flex items-center justify-center transition-colors cursor-pointer`}
+              className={`${parentLoginNotice ? 'mt-[14px]' : 'mt-[22px] md:mt-[19px]'} w-full h-[38px] md:h-[29px] rounded-[6px] bg-[#365ae0] hover:bg-[#2d4ec7] active:bg-[#2542ad] text-white text-[13px] md:text-[11px] font-semibold flex items-center justify-center transition-colors cursor-pointer`}
             >
               View Results →
             </button>
@@ -429,66 +429,66 @@ export default function App() {
 
   if (route === 'parent-access') {
     return (
-      <div className="min-h-screen w-full bg-[#1e1e1e] flex flex-col items-center justify-center px-4 py-8">
+      <div className="min-h-screen w-full bg-[#1e1e1e] flex flex-col items-center justify-center px-3.5 sm:px-4 py-8">
         <div className="flex flex-col items-center text-center">
-          <div className="w-[58px] h-[58px] rounded-[12px] bg-[#c9a227] flex items-center justify-center overflow-hidden shadow-[0_6px_18px_rgba(0,0,0,0.3)]">
+          <div className="w-[66px] h-[66px] md:w-[58px] md:h-[58px] rounded-[12px] bg-[#c9a227] flex items-center justify-center overflow-hidden shadow-[0_6px_18px_rgba(0,0,0,0.3)]">
             <img
               src="/assets/parent-icon.png"
               alt="Parent/Guardian Access Icon"
-              className="w-[46px] h-[46px] object-contain select-none"
+              className="w-[52px] h-[52px] md:w-[46px] md:h-[46px] object-contain select-none"
             />
           </div>
 
           <h1
-            className="mt-[16px] text-[22px] font-bold leading-[1.2] text-white tracking-[-0.01em]"
+            className="mt-[16px] text-[24px] md:text-[22px] font-bold leading-[1.2] text-white tracking-[-0.01em]"
             style={{ fontFamily: 'Georgia, "Times New Roman", serif' }}
           >
             Parent/Guardian Access
           </h1>
-          <p className="mt-[6px] text-[12px] leading-[1.3] text-[#9ca3af]">
+          <p className="mt-[6px] text-[13px] md:text-[12px] leading-[1.3] text-[#9ca3af]">
             Cape Coast Technical Institute
           </p>
         </div>
 
         <main
-          className="mt-[22px] w-full max-w-[308px] bg-white rounded-[12px] px-[18px] pt-[20px] pb-[22px] shadow-[0_12px_36px_rgba(0,0,0,0.45)] flex flex-col"
+          className="mt-[22px] w-full max-w-[440px] md:max-w-[308px] bg-white rounded-[14px] md:rounded-[12px] px-[22px] pt-[24px] pb-[26px] md:px-[18px] md:pt-[20px] md:pb-[22px] shadow-[0_12px_36px_rgba(0,0,0,0.45)] flex flex-col"
           aria-label="Get Your Own Access Code"
         >
           <button
             type="button"
             onClick={() => navigate('login')}
-            className="self-start text-[11px] text-[#64748b] hover:text-[#334155] cursor-pointer"
+            className="self-start text-[12.5px] md:text-[11px] text-[#64748b] hover:text-[#334155] cursor-pointer"
           >
             ← Back to login
           </button>
 
           <h2
-            className="mt-[18px] text-[15.5px] font-bold leading-[1.25] text-[#111827]"
+            className="mt-[18px] text-[18px] md:text-[15.5px] font-bold leading-[1.25] text-[#111827]"
             style={{ fontFamily: 'Georgia, "Times New Roman", serif' }}
           >
             Get Your Own Access Code
           </h2>
 
-          <p className="mt-[8px] text-[11px] leading-[1.48] text-[#64748b]">
+          <p className="mt-[8px] text-[13px] md:text-[11px] leading-[1.48] text-[#64748b]">
             As a parent/guardian, you can get your own independent code to check your
             child&apos;s results — you won&apos;t need their login password. A one-time
             fee of <strong className="font-bold text-[#374151]">GHS 5.50</strong>{' '}
             applies.
           </p>
 
-          <form onSubmit={handlePaystackSubmit} className="mt-[18px] flex flex-col" noValidate>
+          <form onSubmit={handlePaystackSubmit} className="mt-[20px] md:mt-[18px] flex flex-col" noValidate>
             <label
               htmlFor="student-admission-id"
-              className="block text-[9.5px] font-bold uppercase tracking-[0.03em] text-[#475569] mb-[8px]"
+              className="block text-[11px] md:text-[9.5px] font-bold uppercase tracking-[0.03em] text-[#475569] mb-[8px]"
             >
               STUDENT&apos;S ADMISSION ID *
             </label>
             <div className="relative">
               <IdCard
-                size={13}
+                size={15}
                 strokeWidth={1.75}
                 aria-hidden="true"
-                className="pointer-events-none absolute left-[10px] top-1/2 -translate-y-1/2 text-[#94a3b8]"
+                className="pointer-events-none absolute left-[11px] md:left-[10px] top-1/2 -translate-y-1/2 text-[#94a3b8]"
               />
               <input
                 id="student-admission-id"
@@ -500,30 +500,30 @@ export default function App() {
                   if (parentNotice) setParentNotice(null);
                 }}
                 placeholder="e.g. CCTI/ADM24/663"
-                className="w-full h-[31px] rounded-[6px] border border-[#e2e8f0] bg-white pl-[28px] pr-[10px] text-[11px] text-[#1e293b] placeholder:text-[#7c828a] focus:outline-none focus:border-[#17a34b] transition-colors"
+                className="w-full h-[40px] md:h-[31px] rounded-[6px] border border-[#e2e8f0] bg-white pl-[34px] md:pl-[28px] pr-[12px] md:pr-[10px] text-[13px] md:text-[11px] text-[#1e293b] placeholder:text-[#7c828a] focus:outline-none focus:border-[#17a34b] transition-colors"
               />
             </div>
 
             <button
               type="button"
               onClick={() => navigate('retrieve-id')}
-              className="mt-[6px] self-start text-[10.5px] font-semibold text-[#16803e] underline underline-offset-2 hover:opacity-80 cursor-pointer"
+              className="mt-[8px] md:mt-[6px] self-start text-[12.5px] md:text-[10.5px] font-semibold text-[#16803e] underline underline-offset-2 hover:opacity-80 cursor-pointer"
             >
               Forgot your child&apos;s ID?
             </button>
 
             <label
               htmlFor="parent-phone"
-              className="block text-[9.5px] font-bold uppercase tracking-[0.03em] text-[#475569] mt-[15px] mb-[8px]"
+              className="block text-[11px] md:text-[9.5px] font-bold uppercase tracking-[0.03em] text-[#475569] mt-[18px] md:mt-[15px] mb-[8px]"
             >
               YOUR PHONE NUMBER *
             </label>
             <div className="relative">
               <Phone
-                size={12}
+                size={14}
                 strokeWidth={1.75}
                 aria-hidden="true"
-                className="pointer-events-none absolute left-[10px] top-1/2 -translate-y-1/2 text-[#94a3b8]"
+                className="pointer-events-none absolute left-[11px] md:left-[10px] top-1/2 -translate-y-1/2 text-[#94a3b8]"
               />
               <input
                 id="parent-phone"
@@ -535,22 +535,22 @@ export default function App() {
                   if (parentNotice) setParentNotice(null);
                 }}
                 placeholder="e.g. 0244123456"
-                className="w-full h-[31px] rounded-[6px] border border-[#e2e8f0] bg-white pl-[28px] pr-[10px] text-[11px] text-[#1e293b] placeholder:text-[#7c828a] focus:outline-none focus:border-[#17a34b] transition-colors"
+                className="w-full h-[40px] md:h-[31px] rounded-[6px] border border-[#e2e8f0] bg-white pl-[34px] md:pl-[28px] pr-[12px] md:pr-[10px] text-[13px] md:text-[11px] text-[#1e293b] placeholder:text-[#7c828a] focus:outline-none focus:border-[#17a34b] transition-colors"
               />
             </div>
 
             <label
               htmlFor="parent-email"
-              className="block text-[9.5px] font-bold uppercase tracking-[0.03em] text-[#475569] mt-[15px] mb-[8px]"
+              className="block text-[11px] md:text-[9.5px] font-bold uppercase tracking-[0.03em] text-[#475569] mt-[18px] md:mt-[15px] mb-[8px]"
             >
               YOUR EMAIL ADDRESS (OPTIONAL)
             </label>
             <div className="relative">
               <Mail
-                size={12}
+                size={14}
                 strokeWidth={1.75}
                 aria-hidden="true"
-                className="pointer-events-none absolute left-[10px] top-1/2 -translate-y-1/2 text-[#94a3b8]"
+                className="pointer-events-none absolute left-[11px] md:left-[10px] top-1/2 -translate-y-1/2 text-[#94a3b8]"
               />
               <input
                 id="parent-email"
@@ -562,17 +562,17 @@ export default function App() {
                   if (parentNotice) setParentNotice(null);
                 }}
                 placeholder="e.g. you@email.com"
-                className="w-full h-[31px] rounded-[6px] border border-[#e2e8f0] bg-white pl-[28px] pr-[10px] text-[11px] text-[#1e293b] placeholder:text-[#7c828a] focus:outline-none focus:border-[#17a34b] transition-colors"
+                className="w-full h-[40px] md:h-[31px] rounded-[6px] border border-[#e2e8f0] bg-white pl-[34px] md:pl-[28px] pr-[12px] md:pr-[10px] text-[13px] md:text-[11px] text-[#1e293b] placeholder:text-[#7c828a] focus:outline-none focus:border-[#17a34b] transition-colors"
               />
             </div>
-            <p className="mt-[5px] text-[9.5px] leading-[1.45] text-[#64748b] text-left">
+            <p className="mt-[6px] md:mt-[5px] text-[11.5px] md:text-[9.5px] leading-[1.45] text-[#64748b] text-left">
               {"Leave blank if you don't have one — your code will be sent by SMS\u00A0only."}
             </p>
 
             {parentNotice && (
               <div
                 role="alert"
-                className={`mt-[14px] rounded-[6px] border px-[12px] py-[7px] text-[10.5px] leading-[1.35] ${
+                className={`mt-[14px] rounded-[6px] border px-[12px] py-[8px] md:py-[7px] text-[12px] md:text-[10.5px] leading-[1.35] ${
                   parentNotice.type === 'error'
                     ? 'border-[#f1aeb5] bg-[#f8d7da] text-[#58151c]'
                     : 'border-[#bbf7d0] bg-[#f0fdf4] text-[#166534]'
@@ -584,11 +584,11 @@ export default function App() {
 
             <button
               type="submit"
-              className={`${parentNotice ? 'mt-[14px]' : 'mt-[19px]'} w-full h-[30px] rounded-[6px] bg-[#17a34b] hover:bg-[#158f42] active:bg-[#127b38] text-white text-[11px] font-semibold flex items-center justify-center gap-1.5 transition-colors cursor-pointer`}
+              className={`${parentNotice ? 'mt-[14px]' : 'mt-[22px] md:mt-[19px]'} w-full h-[38px] md:h-[30px] rounded-[6px] bg-[#17a34b] hover:bg-[#158f42] active:bg-[#127b38] text-white text-[13px] md:text-[11px] font-semibold flex items-center justify-center gap-1.5 transition-colors cursor-pointer`}
             >
               <svg
-                width="13"
-                height="10"
+                width="14"
+                height="11"
                 viewBox="0 0 14 10"
                 fill="none"
                 aria-hidden="true"
@@ -608,7 +608,7 @@ export default function App() {
               setShowPaymentRefBox((prev) => !prev);
               setPaymentRefNotice(null);
             }}
-            className="mt-[13px] text-center text-[10.5px] font-semibold leading-[1.4] text-[#16803e] hover:underline cursor-pointer"
+            className="mt-[15px] md:mt-[13px] text-center text-[12.5px] md:text-[10.5px] font-semibold leading-[1.4] text-[#16803e] hover:underline cursor-pointer"
           >
             {showPaymentRefBox ? (
               '▲ Hide'
@@ -620,7 +620,7 @@ export default function App() {
           <button
             type="button"
             onClick={() => navigate('parent-login')}
-            className="mt-[14px] text-center text-[10.5px] font-medium text-[#385ce0] hover:underline cursor-pointer"
+            className="mt-[16px] md:mt-[14px] text-center text-[12.5px] md:text-[10.5px] font-medium text-[#385ce0] hover:underline cursor-pointer"
           >
             Already have an access code? Enter it here →
           </button>
@@ -644,9 +644,9 @@ export default function App() {
                       `No completed Paystack transaction was found offline for reference "${ref}".`
                     );
                   }}
-                  className="mt-[14px] rounded-[8px] border border-[#bbf7d0] bg-[#f0fdf4] p-[12px] flex flex-col"
+                  className="mt-[14px] rounded-[8px] border border-[#bbf7d0] bg-[#f0fdf4] p-[14px] md:p-[12px] flex flex-col"
                 >
-                  <p className="text-[10.5px] leading-[1.45] text-[#475569]">
+                  <p className="text-[12px] md:text-[10.5px] leading-[1.45] text-[#475569]">
                     Paste the payment reference from Paystack&apos;s screen or your receipt — no need to pay again.
                   </p>
                   <input
@@ -658,17 +658,17 @@ export default function App() {
                     }}
                     placeholder="e.g. dsj3obz115"
                     aria-label="Paystack payment reference"
-                    className="mt-[10px] w-full h-[30px] rounded-[6px] border border-[#e2e8f0] bg-white px-[10px] text-[11px] text-[#1e293b] placeholder:text-[#7c828a] focus:outline-none focus:border-[#17a34b] transition-colors"
+                    className="mt-[10px] w-full h-[36px] md:h-[30px] rounded-[6px] border border-[#e2e8f0] bg-white px-[10px] text-[12.5px] md:text-[11px] text-[#1e293b] placeholder:text-[#7c828a] focus:outline-none focus:border-[#17a34b] transition-colors"
                   />
                   {paymentRefNotice && (
-                    <p className="mt-[7px] text-[10px] leading-[1.4] text-[#7a1b1b]">
+                    <p className="mt-[7px] text-[11.5px] md:text-[10px] leading-[1.4] text-[#7a1b1b]">
                       {paymentRefNotice}
                     </p>
                   )}
                   <button
                     type="submit"
                     disabled={!paymentReference.trim()}
-                    className={`mt-[8px] w-full h-[24px] rounded-[5px] text-white text-[10.5px] font-semibold transition-colors ${
+                    className={`mt-[10px] md:mt-[8px] w-full h-[32px] md:h-[24px] rounded-[5px] text-white text-[12px] md:text-[10.5px] font-semibold transition-colors ${
                       paymentReference.trim()
                         ? 'bg-[#17a34b] hover:bg-[#158f42] cursor-pointer'
                         : 'bg-[#62c285] cursor-default'
@@ -815,13 +815,13 @@ export default function App() {
   }
 
   return (
-    <div className="min-h-screen w-full flex flex-col items-center justify-center px-4 py-8">
+    <div className="min-h-screen w-full flex flex-col items-center justify-center px-3.5 sm:px-4 py-8">
       <main
-        className="w-full max-w-[667px] md:min-h-[546px] bg-white rounded-[14px] overflow-hidden shadow-[0_6px_28px_rgba(0,0,0,0.06)] border border-[#ebeae6] flex flex-col md:flex-row"
+        className="w-full max-w-[440px] md:max-w-[667px] md:min-h-[546px] bg-white rounded-[14px] overflow-hidden shadow-[0_6px_28px_rgba(0,0,0,0.06)] border border-[#ebeae6] flex flex-col md:flex-row"
         aria-label="CCTI Academic Information Management System Login"
       >
         {/* Left Gold Brand Panel */}
-        <section className="w-full md:w-[300px] shrink-0 bg-[#c9a227] flex flex-col items-center justify-center px-7 py-10 md:pt-[130px] md:pb-[145px] text-center">
+        <section className="hidden md:flex md:w-[300px] shrink-0 bg-[#c9a227] flex-col items-center justify-center px-7 pt-[130px] pb-[145px] text-center">
           <div
             className="w-[138px] h-[140px] rounded-[16px] bg-[#262525] flex items-center justify-center shadow-[0_12px_28px_rgba(0,0,0,0.24)] mb-[11px]"
             aria-hidden="true"
@@ -856,7 +856,7 @@ export default function App() {
         </section>
 
         {/* Right Sign-In Form Panel */}
-        <section className="flex-1 bg-white px-[24px] pt-[25px] pb-[26px] flex flex-col">
+        <section className="flex-1 bg-white px-[24px] pt-[25px] pb-[28px] md:pb-[26px] flex flex-col">
           <div className="flex justify-center">
             <img
               src="/assets/ccti-crest.png"
