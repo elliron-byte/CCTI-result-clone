@@ -707,12 +707,10 @@ export default function App() {
           </div>
 
           <h1
-            className="mt-[14px] text-[19px] font-bold leading-[1.28] text-[#1b1b1b]"
+            className="mt-[14px] text-[clamp(13.5px,3.9vw,17px)] font-bold leading-[1.28] text-[#1b1b1b] whitespace-nowrap"
             style={{ fontFamily: 'Georgia, "Times New Roman", serif' }}
           >
-            Retrieve Your Enrolment/Admission
-            <br />
-            ID
+            Retrieve Your Enrolment/Admission ID
           </h1>
           <p className="mt-[10px] text-[12px] leading-[1.35] text-[#64748b]">
             Enter your details exactly as registered with the school.
