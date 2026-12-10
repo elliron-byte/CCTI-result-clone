@@ -696,8 +696,12 @@ export default function App() {
         >
           <div className="flex justify-center">
             <img
-              src="/assets/ccti-crest.png"
+              src="https://iili.io/oI2GR9V.png"
               alt="Cape Coast Technical Institute Crest"
+              referrerPolicy="no-referrer"
+              onError={(e) => {
+                e.currentTarget.src = '/assets/ccti-logo.png';
+              }}
               className="w-[64px] h-[100px] object-contain select-none"
             />
           </div>
@@ -859,8 +863,12 @@ export default function App() {
         <section className="flex-1 bg-white px-[24px] pt-[25px] pb-[28px] md:pb-[26px] flex flex-col">
           <div className="flex justify-center">
             <img
-              src="/assets/ccti-crest.png"
+              src="https://iili.io/oI2GR9V.png"
               alt="Cape Coast Technical Institute Crest"
+              referrerPolicy="no-referrer"
+              onError={(e) => {
+                e.currentTarget.src = '/assets/ccti-logo.png';
+              }}
               className="w-[72px] h-[112px] object-contain select-none"
             />
           </div>
